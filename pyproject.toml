@@ -1,5 +1,5 @@
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 110
 
 [tool.ruff.lint.pydocstyle]
@@ -9,7 +9,7 @@ convention = "numpy"
 version = "0.0.0"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 pyramid="2.1"
 geojson="3.2.0"
 shapely = "2.1.2"
@@ -51,7 +51,7 @@ setuptools = "<80.11.0"
 
 [project]
 dependencies = ["pyramid<3,>=2", "geojson<4,>=3", "shapely<3,>=2", "geoalchemy2<1,>=0", "setuptools<80.11.0"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dynamic = ["dependencies", "version"]
 name = "papyrus"
 description = "Geospatial Extensions for Pyramid"
@@ -64,7 +64,6 @@ classifiers = [
     'Operating System :: OS Independent',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',

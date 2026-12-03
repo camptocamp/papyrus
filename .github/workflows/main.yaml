@@ -74,7 +74,7 @@ jobs:
       matrix:
         # Test the min and max Python versions supported by the project
         include:
-          - python-version: "3.10"
+          - python-version: "3.11"
             role: min
           # renovate: datasource=python-version depName=python-test-matrix
           - python-version: "3.14"

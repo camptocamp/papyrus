@@ -107,9 +107,8 @@ class GeoInterface:
                     shape = asShape(geom)
                     setattr(self, p.key, from_shape(shape, srid=srid))
                     self._shape = shape
-            elif not col.primary_key:
-                if p.key in feature.properties:
-                    setattr(self, p.key, feature.properties[p.key])
+            elif not col.primary_key and p.key in feature.properties:
+                setattr(self, p.key, feature.properties[p.key])
 
         if self.__add_properties__:
             for k in self.__add_properties__:  # pylint: disable=not-an-iterable
