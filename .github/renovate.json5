@@ -21,7 +21,7 @@
      */
     {
       customType: "regex",
-      fileMatch: ["^\\.github/workflows/main\\.yaml$"],
+      managerFilePatterns: ["/^\\.github/workflows/main\\.yaml$/"],
       matchStrings: [
         '# renovate: datasource=(?<datasource>[a-z-]+) depName=(?<depName>[a-z-]+)\\n          - python-version: "(?<currentValue>[0-9]+\\.[0-9]+)"',
       ],
