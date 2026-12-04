@@ -1,5 +1,5 @@
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 110
 
 [tool.ruff.lint.pydocstyle]
@@ -9,7 +9,7 @@ convention = "numpy"
 version = "0.0.0"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 pyramid="2.1"
 geojson="3.2.0"
 shapely = "2.1.2"
@@ -17,7 +17,7 @@ geoalchemy2 = "0.18.4"
 setuptools = "80.10.2"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.0", extras = ["with-bandit", "with-mypy", "with-pyroma", "with-ruff", "with_ruff", "with_pyroma"] }
+prospector = { version = "1.20.1", extras = ["with-bandit", "with-mypy", "with-pyroma", "with-ruff", "with_ruff", "with_pyroma"] }
 prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
 pytest = "9.2.0"
@@ -26,8 +26,8 @@ psycopg2 = "2.9.13"
 id = "1.6.1"
 claims = "0.3.0"
 types-requests = "2.33.0.20261030"
-ruff = "0.17.3"
-pylint = "4.1.3"
+ruff = "0.17.6"
+pylint = "4.1.4"
 
 [tool.poetry-dynamic-versioning]
 enable = true
@@ -51,7 +51,7 @@ setuptools = "<80.11.0"
 
 [project]
 dependencies = ["pyramid<3,>=2", "geojson<4,>=3", "shapely<3,>=2", "geoalchemy2<1,>=0", "setuptools<80.11.0"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dynamic = ["dependencies", "version"]
 name = "papyrus"
 description = "Geospatial Extensions for Pyramid"
@@ -64,7 +64,6 @@ classifiers = [
     'Operating System :: OS Independent',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
