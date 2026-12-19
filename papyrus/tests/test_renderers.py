@@ -1,3 +1,5 @@
+# Copyright (c) 2008-2026 Camptocamp.  All rights reserved.
+
 import json
 import re
 import unittest
@@ -79,13 +81,13 @@ class Test_GeoJSON(unittest.TestCase):
 
     def test_date(self):
         renderer = self._callFUT()
-        import datetime
+        import datetime as dt
 
         f = {
             "type": "Feature",
             "id": 1,
             "geometry": {"type": "Point", "coordinates": [53, -4]},
-            "properties": {"date": datetime.date(2011, 5, 21)},
+            "properties": {"date": dt.date(2011, 5, 21)},
         }
         request = testing.DummyRequest()
         result = renderer(f, {"request": request})
@@ -100,13 +102,13 @@ class Test_GeoJSON(unittest.TestCase):
 
     def test_time(self):
         renderer = self._callFUT()
-        import datetime
+        import datetime as dt
 
         f = {
             "type": "Feature",
             "id": 1,
             "geometry": {"type": "Point", "coordinates": [53, -4]},
-            "properties": {"time": datetime.time(11, 5, 21)},
+            "properties": {"time": dt.time(11, 5, 21)},
         }
         request = testing.DummyRequest()
         result = renderer(f, {"request": request})
@@ -121,9 +123,9 @@ class Test_GeoJSON(unittest.TestCase):
 
     def test_datetime(self):
         renderer = self._callFUT()
-        import datetime
+        import datetime as dt
 
-        datetime_ = datetime.datetime(2011, 5, 21, 20, 55, 12)
+        datetime_ = dt.datetime(2011, 5, 21, 20, 55, 12)
         f = {
             "type": "Feature",
             "id": 1,
@@ -215,7 +217,7 @@ class Test_GeoJSON(unittest.TestCase):
                     "type": "Feature",
                     "id": 1,
                     "properties": {"title": "Dict 1"},
-                }
+                },
             ],
         }  # NOQA
         assert request.response.content_type == "application/geo+json"
