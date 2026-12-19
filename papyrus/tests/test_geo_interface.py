@@ -1,3 +1,5 @@
+# Copyright (c) 2008-2026 Camptocamp.  All rights reserved.
+
 import json
 import unittest
 
@@ -108,7 +110,10 @@ class GeoInterfaceTests(unittest.TestCase):
         )
 
         child2_table = Table(
-            "child2", md, Column("id", types.Integer, primary_key=True), Column("name", types.Unicode)
+            "child2",
+            md,
+            Column("id", types.Integer, primary_key=True),
+            Column("name", types.Unicode),
         )
 
         parent_table = Table(

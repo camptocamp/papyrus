@@ -30,6 +30,12 @@ repos:
         additional_dependencies:
           - uv==0.13.10 # pypi
         files: ^\.github/publish/pyproject\.toml$
+      - id: prospector-to-ruff
+        additional_dependencies:
+          - prospector-profile-duplicated==1.10.5 # pypi
+          - prospector-profile-utils==1.26.1 # pypi
+        args:
+          - --test=.prospector-tests.yaml
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
     hooks:
