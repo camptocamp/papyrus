@@ -1,3 +1,5 @@
+# Copyright (c) 2008-2026 Camptocamp.  All rights reserved.
+
 # a fake view module for the purpose of the tests
 
 from pyramid.view import view_config
