@@ -1,4 +1,4 @@
-# Copyright (c) 2008-2026 Camptocamp.  All rights reserved.
+# Copyright (c) 2008-2027 Camptocamp.  All rights reserved.
 
 import geojson
 from geoalchemy2.shape import from_shape, to_shape

@@ -1,4 +1,4 @@
-# Copyright (c) 2008-2026 Camptocamp.  All rights reserved.
+# Copyright (c) 2008-2027 Camptocamp.  All rights reserved.
 
 # a fake view module for the purpose of the tests
 
